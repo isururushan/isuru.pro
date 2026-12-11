@@ -107,7 +107,7 @@ export default function Home() {
   const education: Education[] = useMemo(
     () => [
       {
-        program: "BIT (Hons) Information Technology — Reading",
+        program: "BIT (Hons) Information Technology",
         institute: "Eurasia Campus (Contributed with Nile University of Science and Technology)",
         period: "2022",
       },
