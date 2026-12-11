@@ -331,7 +331,7 @@ export default function Home() {
               <div className="relative">
                 <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-r from-blue-600/20 to-purple-600/20 blur-2xl" />
                 <Image
-                  src="images/profile2.jpeg"
+                  src="images/Proud Graduate with Medallion.png"
                   alt="Isuru Rushan Aberathne"
                   width={420}
                   height={520}
