@@ -234,7 +234,7 @@ export default function Home() {
             <a href="#top" className="font-semibold tracking-tight">
               Isuru Rushan Aberathne
               <span className="ml-2 text-xs px-2 py-1 rounded-full bg-blue-600/10 text-blue-700 dark:text-blue-300 dark:bg-blue-500/10">
-                Full Stack Engineer
+                ICT Technical Officer • Application Support | Software Engineering & IT Operations
               </span>
             </a>
 
@@ -275,9 +275,10 @@ export default function Home() {
               </motion.h1>
 
               <motion.p variants={fadeUp} className="mt-5 text-lg leading-relaxed opacity-90">
-                Self-motivated Full Stack Developer with 3+ years of experience in designing and
-                implementing scalable software solutions. Strong focus on backend engineering,
-                API development, performance, and maintainable architecture.
+                ICT Technical Officer at the Faculty of Computing, University of Sri Jayewardenepura,
+                with a background in software engineering, application support, and IT operations.
+                I combine hands-on technical support with 4+ years of experience in backend development,
+                API integration, and building maintainable web applications.
               </motion.p>
 
               <motion.div variants={fadeUp} className="mt-7 flex flex-wrap gap-3">
@@ -349,29 +350,32 @@ export default function Home() {
               <div className="md:col-span-1">
                 <h2 className="text-2xl font-bold">About Me</h2>
                 <p className="mt-2 text-sm opacity-80">
-                  Reliable backend systems, clean APIs, and practical delivery.
+                  ICT support, reliable technology services, and practical software solutions.
                 </p>
               </div>
 
               <div className="md:col-span-2 text-base leading-relaxed opacity-90 space-y-4">
                 <p>
-                  I build scalable backend solutions and APIs with a strong focus on performance,
-                  security basics, and maintainability. I enjoy designing clean architectures that
-                  are easy to extend and support in real projects.
+                  I currently work as an ICT Technical Officer at the Faculty of Computing,
+                  University of Sri Jayewardenepura. I support day-to-day ICT operations, assist users
+                  with technical issues, and help maintain computer laboratories and teaching-space
+                  technology.
                 </p>
                 <p>
-                  I work comfortably with cross-functional teams, contribute to delivery improvements
-                  through CI/CD, and help ensure quality through testing and debugging.
+                  Alongside my ICT support responsibilities, I bring software engineering experience
+                  in backend development, REST API integration, database management, testing, and
+                  troubleshooting. I enjoy solving practical technical problems and continuously
+                  improving the reliability and usability of systems.
                 </p>
 
                 <div className="flex flex-wrap gap-2 pt-2">
+                  <Pill>ICT Support</Pill>
+                  <Pill>IT Operations</Pill>
+                  <Pill>Application Support</Pill>
                   <Pill>Laravel</Pill>
                   <Pill>REST APIs</Pill>
-                  <Pill>Express.js</Pill>
                   <Pill>MySQL</Pill>
                   <Pill>CI/CD</Pill>
-                  <Pill>AWS</Pill>
-                  <Pill>Agile</Pill>
                 </div>
               </div>
             </div>
@@ -386,7 +390,7 @@ export default function Home() {
                 Experience
               </motion.h2>
               <motion.p variants={fadeUp} className="text-center mt-3 opacity-80">
-                Roles and impact across backend, APIs, and delivery.
+                Experience in university ICT operations, technical support, application support, and software development.
               </motion.p>
 
               <motion.div variants={stagger} className="mt-12 space-y-8">
