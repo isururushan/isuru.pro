@@ -61,9 +61,22 @@ export default function Home() {
   const experiences: Experience[] = useMemo(
     () => [
       {
+        role: "ICT Technical Officer",
+        company: "Faculty of Computing, University of Sri Jayewardenepura",
+        period: "June 2026 - Present",
+        location: "Sri Lanka",
+        points: [
+          "Provide day-to-day ICT and technical support for faculty operations.",
+          "Assist staff and students with hardware, software, and connectivity-related issues.",
+          "Support the availability of computer laboratories and lecture-hall technology, including smart boards and projectors.",
+          "Install, configure, maintain, and troubleshoot computers, peripherals, and software applications.",
+          "Follow up on technical issues and help maintain reliable ICT services for teaching, learning, and administrative activities.",
+        ],
+      },
+      {
         role: "Software Engineer | Full Stack",
         company: "Beyond IT Solutions (Japan)",
-        period: "Sep 2023 – Present",
+        period: "Sep 2023 – May 2026",
         location: "Japan · Remote",
         type: "Full-time",
         points: [
